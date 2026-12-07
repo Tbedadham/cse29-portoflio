@@ -1,5 +1,5 @@
 
-# 🦇 Welcome to Gotham City
+# Welcome to Gotham City
 
 *The city never sleeps. Neither do CSE 29 students.*
 
