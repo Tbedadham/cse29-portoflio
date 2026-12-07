@@ -1,5 +1,5 @@
 
-# 🦇 The Batcomputer
+# The Batcomputer
 
 *Welcome to the Batcave.*
 
@@ -42,6 +42,9 @@ Bruce Wayne. Definitely not a sleep-deprived UCSD student.
 [Official Batman Website](https://www.dc.com/characters/batman)
 
 ---
+
+[Return to Homepage](index.html)
+
 
 **Gotham needs me. Unfortunately, so does Gradescope.**
 
