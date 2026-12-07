@@ -7,7 +7,7 @@ Welcome to my website dedicated to the Dark Knight.
 
 ## Explore
 
-[Enter the Batcave](batman.html)
+[Enter the Batcave](./batman.html)
 
 
 
