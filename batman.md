@@ -43,7 +43,7 @@ Bruce Wayne. Definitely not a sleep-deprived UCSD student.
 
 ---
 
-[Return to Homepage](index.html)
+[Enter the Batcave](./batman.html)
 
 
 **Gotham needs me. Unfortunately, so does Gradescope.**
